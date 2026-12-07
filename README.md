@@ -57,6 +57,7 @@ Key Highlights:
 * KPI tracking and dashboard development.
 * Business insights and recommendations.
 https://github.com/KaushikPatel-1/samsung-logistics-performance-dashboard.git
+
 🚚 2. B2B Fulfillment Delivery Tracker
 
 A business-focused project related to B2B order fulfillment and delivery tracking, designed to explore operational performance and delivery-related information.
@@ -68,9 +69,7 @@ Key Highlights:
 * Data organization and analysis.
 * Operational performance understanding.
 * Business-focused reporting.
-
-⸻
-
+https://github.com/KaushikPatel-1/b2b-fulfillment-delivery-tracker.git
 🔭 Portfolio Roadmap
 
 I’m expanding my portfolio with practical, business-oriented analytics projects.
