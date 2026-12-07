@@ -23,11 +23,9 @@ I enjoy exploring datasets, identifying patterns, understanding business perform
 
 My Goal: To become a skilled Data Analyst who can transform business data into clear, meaningful, and actionable insights.
 
-⸻
+🛠️ Technical Skills & Toolselligence
 
-🛠️ Technical Skills & Tools
-
-📊 Data Analysis & Business Intelligence
+📊 Data Analysis & Business Int
 
 💻 Programming & Database
 
@@ -44,8 +42,6 @@ My Goal: To become a skilled Data Analyst who can transform business data into c
 * Business Performance Analysis
 * KPI Monitoring and Reporting
 * Supply Chain and Logistics Analysis
-
-⸻
 
 📂 Featured Projects
 
