@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=shark&color=0:0F766E,100:F59E0B&height=220&section=header&text=YOUR%20NAME&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Aspiring%20Data%20Analyst%20%7C%20Turning%20Raw%20Data%20Into%20Decisions&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0F172A,100:0EA5E9&height=220&section=header&text=KAUSHIK%20PATEL&fontSize=46&fontColor=FFFFFF&fontAlignY=40&desc=Aspiring%20Data%20Analyst%20%7C%20Turning%20Raw%20Data%20Into%20Decisions&descSize=16&descAlignY=62&animation=fadeIn" width="100%" />
 </p>
