@@ -1,1 +1,2 @@
-![Kaushik Patel](https://capsule-render.vercel.app/api?type=slice&color=0:111827,100:F97316&height=240&section=header&text=KAUSHIK%20PATEL&fontSize=48&fontColor=FFFFFF&fontAlignY=45&desc=Aspiring%20Data%20Analyst%20%7C%20SQL%20%7C%20Power%20BI%20%7C%20Excel&descSize=17&descAlignY=68)
+![Kaushik Patel](banner.png)
+<img width="1280" height="548" alt="WhatsApp Image 2026-12-07 at 9 00 42 PM" src="https://github.com/user-attachments/assets/36457ec6-cc9f-4cfe-8a74-da6abdd02375" />
