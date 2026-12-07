@@ -18,3 +18,6 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7F1D1D,50:DC2626,100:FBBF24&height=200&section=header&text=KAUSHIK%20PATEL&fontSize=48&fontColor=FFFFFF&stroke=FFFFFF&strokeWidth=1&fontAlignY=42&desc=Aspiring%20Data%20Analyst%20%7C%20Python%20%7C%20Power%20BI&descSize=17&descAlignY=65&animation=blink" width="100%" />
 </p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-USERNAME/main/banner.svg" width="100%" />
+</p>
