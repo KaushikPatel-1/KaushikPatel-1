@@ -56,7 +56,7 @@ Key Highlights:
 * Customer performance analysis.
 * KPI tracking and dashboard development.
 * Business insights and recommendations.
-
+https://github.com/KaushikPatel-1/samsung-logistics-performance-dashboard.git
 🚚 2. B2B Fulfillment Delivery Tracker
 
 A business-focused project related to B2B order fulfillment and delivery tracking, designed to explore operational performance and delivery-related information.
