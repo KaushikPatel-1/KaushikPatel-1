@@ -4,8 +4,8 @@
 👋 Hi, I’m Kaushik Patel!
 
 📍 Bhopal, India · 📊 Aspiring Data Analyst · 🌱 Always Learning
-
-⸻
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/kaushik-patel-1b3ab81b2) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kaushikpatel4680@gmail.com) 
 
 🚀 About Me
 
@@ -104,7 +104,10 @@ Project	Focus Area
 
 🔥 Contribution Streak
 
-⸻
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=KaushikPatel-1&theme=gruvbox_light&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=KaushikPatel-1&theme=gruvbox_light&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=KaushikPatel-1&theme=gruvbox_light&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 📊 Contribution Activity
 
@@ -114,15 +117,10 @@ Project	Focus Area
 
 I’m always interested in connecting with fellow data enthusiasts, collaborating on projects, learning new technologies, and exploring opportunities in Data Analytics.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/kaushik-patel-1b3ab81b2) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kaushikpatel4680@gmail.com) 
+
 
 # 💻 Tech Stack:
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=KaushikPatel-1&theme=gruvbox_light&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=KaushikPatel-1&theme=gruvbox_light&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=KaushikPatel-1&theme=gruvbox_light&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=KaushikPatel-1&limit=5&theme=dark&combine_all_yearly_contributions=true)
