@@ -5,7 +5,7 @@
 
 🚀 About Me
 
-Hello! I’m Kaushik Patel, an aspiring Data Analyst passionate about transforming raw data into meaningful insights and supporting data-driven business decisions.www.linkedin.com/in/kaushik-patel-1b3ab81b2
+Hello! I’m Kaushik Patel, an aspiring Data Analyst passionate about transforming raw data into meaningful insights and supporting data-driven business decisions
 
 I enjoy exploring datasets, identifying patterns, understanding business performance, and creating dashboards that make information easier to understand. I am developing my analytical and technical skills through practical projects and continuous learning.
 
