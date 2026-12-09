@@ -5,11 +5,11 @@
 
 📍 Bhopal, India · 📊 Aspiring Data Analyst · 🌱 Always Learning
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/kaushik-patel-1b3ab81b2) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kaushikpatel4680@gmail.com) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/kaushik-patel-1b3ab81b2) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kaushikpatel4680@gmail.com) 
 
 🚀 About Me
 
-Hello! I’m Kaushik Patel, an aspiring Data Analyst passionate about transforming raw data into meaningful insights and supporting data-driven business decisions.
+Hello! I’m Kaushik Patel, an aspiring Data Analyst passionate about transforming raw data into meaningful insights and supporting data-driven business decisions.www.linkedin.com/in/kaushik-patel-1b3ab81b2
 
 I enjoy exploring datasets, identifying patterns, understanding business performance, and creating dashboards that make information easier to understand. I am developing my analytical and technical skills through practical projects and continuous learning.
 
