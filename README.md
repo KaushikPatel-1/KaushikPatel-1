@@ -3,10 +3,6 @@
 <img width="1280" height="548" alt="WhatsApp Image 2026-12-07 at 9 00 42 PM" src="https://github.com/user-attachments/assets/36457ec6-cc9f-4cfe-8a74-da6abdd02375" />
 👋 Hi, I’m Kaushik Patel!
 
-📍 Bhopal, India · 📊 Aspiring Data Analyst · 🌱 Always Learning
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/kaushik-patel-1b3ab81b2) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kaushikpatel4680@gmail.com) 
-
 🚀 About Me
 
 Hello! I’m Kaushik Patel, an aspiring Data Analyst passionate about transforming raw data into meaningful insights and supporting data-driven business decisions.www.linkedin.com/in/kaushik-patel-1b3ab81b2
@@ -113,28 +109,6 @@ Project	Focus Area
 
 ⸻
 
-🤝 Let’s Connect
 
-I’m always interested in connecting with fellow data enthusiasts, collaborating on projects, learning new technologies, and exploring opportunities in Data Analytics.
-
-
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=KaushikPatel-1&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![](https://komarev.com/ghpvc/?username=KaushikPatel-1&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-⸻
-
-💡 My Philosophy
-
-“Great insights come from asking the right questions and understanding the story behind the data.”
-
-⭐ Thanks for visiting my GitHub profile!
 
 Learning · Building · Analysing · Growing
