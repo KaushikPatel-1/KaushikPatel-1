@@ -107,9 +107,6 @@ Project	Focus Area
 
 
 
-
-
-
 <!-- ===================== HEADER ===================== -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:1F2937,100:F97316&height=240&section=header&text=KAUSHIK%20PATEL&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Aspiring%20Data%20Analyst%20%7C%20Power%20BI%20%7C%20SQL%20%7C%20Python%20Basic&descSize=18&descAlignY=60&animation=twinkling" width="100%" alt="Kaushik Patel banner" />
