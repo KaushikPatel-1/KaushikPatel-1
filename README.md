@@ -109,15 +109,10 @@ Project	Focus Area
 
 
 
+
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,60:111827,100:F97316&height=230&section=header&text=KAUSHIK%20PATEL&fontSize=50&fontColor=FFFFFF&fontAlignY=42&desc=Aspiring%20Data%20Analyst%20%7C%20Excel%20%7C%20Power%20BI%20%7C%20SQL%20%7C%20Python&descSize=17&descAlignY=66&animation=fadeIn" width="100%" alt="Kaushik Patel banner" />
-</p>
-
-<p align="center">
-  <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=F97316&center=true&vCenter=true&width=720&lines=Data+Analytics+%7C+Business+Intelligence;Building+Dashboards+That+Tell+a+Story;Supply+Chain+%26+Logistics+Analysis;Learning+%E2%80%A2+Building+%E2%80%A2+Growing" alt="Typing animation" />
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:1F2937,100:F97316&height=240&section=header&text=KAUSHIK%20PATEL&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Aspiring%20Data%20Analyst%20%7C%20Power%20BI%20%7C%20SQL%20%7C%20Python%20Basic&descSize=18&descAlignY=60&animation=twinkling" width="100%" alt="Kaushik Patel banner" />
 </p>
 
 <p align="center">
@@ -306,8 +301,10 @@ I'm always open to connecting with fellow data enthusiasts, collaborating on pro
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,60:111827,100:F97316&height=100&section=footer" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:1F2937,100:F97316&height=100&section=footer" width="100%" alt="Footer" />
 </p>
 
 
-Learning · Building · Analysing · Growing
+
+
+
