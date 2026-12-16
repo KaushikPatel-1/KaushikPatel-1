@@ -109,7 +109,7 @@ Project	Focus Area
 
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:1F2937,100:F97316&height=240&section=header&text=KAUSHIK%20PATEL&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Aspiring%20Data%20Analyst%20%7C%20Power%20BI%20%7C%20SQL%20%7C%20Python%20Basic&descSize=18&descAlignY=60&animation=twinkling" width="100%" alt="Kaushik Patel banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:00C9FF&height=220&section=header&text=KAUSHIK%20PATEL&fontSize=43&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Data%20Analyst%20%7C%20Power%20BI%20%7C%20SQL%20%7C%20Python%20Basic&descSize=17&descAlignY=58" width="100%" alt="Kaushik Patel banner" />
 </p>
 
 <p align="center">
@@ -298,10 +298,5 @@ I'm always open to connecting with fellow data enthusiasts, collaborating on pro
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:1F2937,100:F97316&height=100&section=footer" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:00C9FF&height=120&section=footer" width="100%" alt="Footer" />
 </p>
-
-
-
-
-
